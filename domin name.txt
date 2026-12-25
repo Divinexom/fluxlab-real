@@ -1,0 +1,27 @@
+domain :  getfluxlab.com
+
+
+
+
+email : hello@fluxlab.com
+
+
+
+  - Local:        http://localhost:3000
+   - Network:      http://192.168.56.1:3000
+   - Environments: .env.local
+
+
+
+cloudfare-
+CLOUDFLARE_R2_ACCOUNT_ID = 6c75fa86c964e677df5855cd3f39033c
+
+CLOUDFLARE_R2_ACCESS_KEY_ID = 28c53620c28a3c05a64a9b295af0abcf
+
+CLOUDFLARE_R2_SECRET_ACCESS_KEY = aee0dd5404b70f34841b738be16ed8cf9253bb1e1ffeb42f60b0834a3acd5109
+
+CLOUDFLARE_R2_BUCKET = fluxlab-videos
+
+SUPABASE-
+NEXT_PUBLIC_SUPABASE_URL = https://tpbapbrngbgncnsalcbg.supabase.co/rest/v1/
+
